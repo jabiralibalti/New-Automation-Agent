@@ -1,0 +1,6 @@
+{
+  "name": "Innovation Email Automation System",
+  "description": "Multi-industry innovation discovery, verification, newsletter generation, and mandatory human-approved email automation dashboard with downloadable Python CrewAI + Ollama project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

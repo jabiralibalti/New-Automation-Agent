@@ -1,0 +1,21 @@
+# Secrets and environment variables
+.env
+*.env.local
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Local database & runtime logs
+data/*.db
+data/*.db-journal
+data/*.db-wal
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
